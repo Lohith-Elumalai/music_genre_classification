@@ -1,0 +1,3 @@
+"Model","Accuracy"
+"Random Forest",0.871177944862155
+"XGBoost",0.782957393483709

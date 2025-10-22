@@ -1,0 +1,88 @@
+ chroma_stft_mean   chroma_stft_var       rms_mean          rms_var        spectral_centroid_mean
+ Min.   :-3.01137   Min.   :-7.21533   Min.   :-1.8952   Min.   :-0.7464   Min.   :-2.29627      
+ 1st Qu.:-0.70564   1st Qu.:-0.52334   1st Qu.:-0.6868   1st Qu.:-0.5750   1st Qu.:-0.75618      
+ Median : 0.05756   Median : 0.02405   Median :-0.1401   Median :-0.3305   Median : 0.01251      
+ Mean   : 0.00000   Mean   : 0.00000   Mean   : 0.0000   Mean   : 0.0000   Mean   : 0.00000      
+ 3rd Qu.: 0.69539   3rd Qu.: 0.64505   3rd Qu.: 0.6633   3rd Qu.: 0.1267   3rd Qu.: 0.68279      
+ Max.   : 4.08936   Max.   : 3.74490   Max.   : 4.5475   Max.   : 8.3497   Max.   : 4.30042      
+                                                                                                 
+ spectral_centroid_var spectral_bandwidth_mean spectral_bandwidth_var  rolloff_mean       rolloff_var     
+ Min.   :-0.9561       Min.   :-3.20347        Min.   :-1.1553        Min.   :-2.37977   Min.   :-1.0928  
+ 1st Qu.:-0.6747       1st Qu.:-0.65078        1st Qu.:-0.6858        1st Qu.:-0.72334   1st Qu.:-0.7179  
+ Median :-0.3485       Median :-0.01988        Median :-0.2793        Median : 0.03977   Median :-0.3147  
+ Mean   : 0.0000       Mean   : 0.00000        Mean   : 0.0000        Mean   : 0.00000   Mean   : 0.0000  
+ 3rd Qu.: 0.3351       3rd Qu.: 0.63795        3rd Qu.: 0.3976        3rd Qu.: 0.62455   3rd Qu.: 0.4254  
+ Max.   :10.0639       Max.   : 2.69697        Max.   :11.0199        Max.   : 2.99706   Max.   : 7.6235  
+                                                                                                          
+ zero_crossing_rate_mean zero_crossing_rate_var  harmony_mean       harmony_var      perceptr_mean    
+ Min.   :-1.9507         Min.   :-0.7237        Min.   :-15.4801   Min.   :-0.9972   Min.   :-7.5810  
+ 1st Qu.:-0.7730         1st Qu.:-0.5514        1st Qu.:  0.1399   1st Qu.:-0.6737   1st Qu.:-0.1656  
+ Median :-0.1032         Median :-0.3403        Median :  0.2071   Median :-0.3299   Median : 0.3066  
+ Mean   : 0.0000         Mean   : 0.0000        Mean   :  0.0000   Mean   : 0.0000   Mean   : 0.0000  
+ 3rd Qu.: 0.6609         3rd Qu.: 0.1211        3rd Qu.:  0.2235   3rd Qu.: 0.3725   3rd Qu.: 0.3755  
+ Max.   : 5.3696         Max.   :17.3140        Max.   :  9.4459   Max.   : 9.0597   Max.   : 6.5121  
+                                                                                                      
+  perceptr_var         tempo            mfcc1_mean        mfcc1_var         mfcc2_mean         mfcc2_var      
+ Min.   :-0.8419   Min.   :-3.05395   Min.   :-4.8541   Min.   :-1.0722   Min.   :-3.26020   Min.   :-1.2598  
+ 1st Qu.:-0.6757   1st Qu.:-0.65412   1st Qu.:-0.5265   1st Qu.:-0.6416   1st Qu.:-0.71941   1st Qu.:-0.6926  
+ Median :-0.3389   Median :-0.05593   Median : 0.2377   Median :-0.2703   Median :-0.06834   Median :-0.2694  
+ Mean   : 0.0000   Mean   : 0.00000   Mean   : 0.0000   Mean   : 0.0000   Mean   : 0.00000   Mean   : 0.0000  
+ 3rd Qu.: 0.2884   3rd Qu.: 0.56718   3rd Qu.: 0.7095   3rd Qu.: 0.3406   3rd Qu.: 0.61358   3rd Qu.: 0.4013  
+ Max.   : 8.0078   Max.   : 4.92900   Max.   : 2.3800   Max.   :16.2613   Max.   : 4.33258   Max.   : 9.8828  
+                                                                                                              
+   mfcc3_mean         mfcc3_var         mfcc4_mean         mfcc4_var         mfcc5_mean         mfcc5_var      
+ Min.   :-3.93179   Min.   :-1.2636   Min.   :-4.06540   Min.   :-1.3545   Min.   :-3.38114   Min.   :-1.2269  
+ 1st Qu.:-0.70454   1st Qu.:-0.6777   1st Qu.:-0.71852   1st Qu.:-0.7173   1st Qu.:-0.72755   1st Qu.:-0.6941  
+ Median :-0.06836   Median :-0.2633   Median : 0.03523   Median :-0.2549   Median : 0.03207   Median :-0.2698  
+ Mean   : 0.00000   Mean   : 0.0000   Mean   : 0.00000   Mean   : 0.0000   Mean   : 0.00000   Mean   : 0.0000  
+ 3rd Qu.: 0.66489   3rd Qu.: 0.3846   3rd Qu.: 0.70632   3rd Qu.: 0.4375   3rd Qu.: 0.73471   3rd Qu.: 0.4092  
+ Max.   : 3.78938   Max.   :12.8150   Max.   : 2.94722   Max.   :15.9190   Max.   : 3.59970   Max.   :12.9506  
+                                                                                                               
+   mfcc6_mean         mfcc6_var         mfcc7_mean         mfcc7_var         mfcc8_mean       
+ Min.   :-3.97429   Min.   :-1.3507   Min.   :-3.54992   Min.   :-1.3877   Min.   :-4.593194  
+ 1st Qu.:-0.76160   1st Qu.:-0.7093   1st Qu.:-0.77931   1st Qu.:-0.7159   1st Qu.:-0.740617  
+ Median : 0.04217   Median :-0.2663   Median :-0.01282   Median :-0.2609   Median :-0.009968  
+ Mean   : 0.00000   Mean   : 0.0000   Mean   : 0.00000   Mean   : 0.0000   Mean   : 0.000000  
+ 3rd Qu.: 0.79365   3rd Qu.: 0.4168   3rd Qu.: 0.76938   3rd Qu.: 0.4287   3rd Qu.: 0.792886  
+ Max.   : 3.08479   Max.   :10.2527   Max.   : 2.99260   Max.   : 8.7548   Max.   : 4.939104  
+                                                                                              
+   mfcc8_var         mfcc9_mean         mfcc9_var        mfcc10_mean         mfcc10_var       mfcc11_mean      
+ Min.   :-1.4798   Min.   :-3.40313   Min.   :-1.4767   Min.   :-4.65045   Min.   :-1.4623   Min.   :-4.28376  
+ 1st Qu.:-0.7092   1st Qu.:-0.74720   1st Qu.:-0.7031   1st Qu.:-0.74076   1st Qu.:-0.6831   1st Qu.:-0.72867  
+ Median :-0.2464   Median :-0.04453   Median :-0.2631   Median :-0.01436   Median :-0.2321   Median : 0.02351  
+ Mean   : 0.0000   Mean   : 0.00000   Mean   : 0.0000   Mean   : 0.00000   Mean   : 0.0000   Mean   : 0.00000  
+ 3rd Qu.: 0.4318   3rd Qu.: 0.76409   3rd Qu.: 0.4363   3rd Qu.: 0.79486   3rd Qu.: 0.4094   3rd Qu.: 0.72679  
+ Max.   :10.2562   Max.   : 4.24078   Max.   : 7.7549   Max.   : 5.68955   Max.   : 9.8680   Max.   : 6.79373  
+                                                                                                               
+   mfcc11_var       mfcc12_mean         mfcc12_var       mfcc13_mean         mfcc13_var       mfcc14_mean      
+ Min.   :-1.4624   Min.   :-3.79410   Min.   :-1.4793   Min.   :-3.38812   Min.   :-1.3798   Min.   :-4.20012  
+ 1st Qu.:-0.6513   1st Qu.:-0.71002   1st Qu.:-0.6226   1st Qu.:-0.72440   1st Qu.:-0.6234   1st Qu.:-0.66154  
+ Median :-0.2500   Median :-0.03312   Median :-0.2289   Median : 0.05361   Median :-0.2361   Median : 0.01286  
+ Mean   : 0.0000   Mean   : 0.00000   Mean   : 0.0000   Mean   : 0.00000   Mean   : 0.0000   Mean   : 0.00000  
+ 3rd Qu.: 0.3935   3rd Qu.: 0.75947   3rd Qu.: 0.3258   3rd Qu.: 0.70617   3rd Qu.: 0.3425   3rd Qu.: 0.67362  
+ Max.   :15.6162   Max.   : 6.10716   Max.   :13.7912   Max.   : 5.79907   Max.   :14.3997   Max.   : 5.35296  
+                                                                                                               
+   mfcc14_var       mfcc15_mean          mfcc15_var       mfcc16_mean          mfcc16_var     
+ Min.   :-1.3480   Min.   :-4.434101   Min.   :-1.3743   Min.   :-4.934179   Min.   :-1.4129  
+ 1st Qu.:-0.5741   1st Qu.:-0.676114   1st Qu.:-0.5756   1st Qu.:-0.640911   1st Qu.:-0.5924  
+ Median :-0.2189   Median : 0.004125   Median :-0.2373   Median : 0.002334   Median :-0.2406  
+ Mean   : 0.0000   Mean   : 0.000000   Mean   : 0.0000   Mean   : 0.000000   Mean   : 0.0000  
+ 3rd Qu.: 0.2864   3rd Qu.: 0.667574   3rd Qu.: 0.2635   3rd Qu.: 0.645408   3rd Qu.: 0.2696  
+ Max.   :22.3663   Max.   : 5.382451   Max.   :15.2587   Max.   : 6.572831   Max.   :18.4057  
+                                                                                              
+  mfcc17_mean         mfcc17_var       mfcc18_mean          mfcc18_var       mfcc19_mean      
+ Min.   :-4.15880   Min.   :-1.3829   Min.   :-4.144461   Min.   :-1.2848   Min.   :-4.88109  
+ 1st Qu.:-0.66105   1st Qu.:-0.6071   1st Qu.:-0.628524   1st Qu.:-0.5986   1st Qu.:-0.63321  
+ Median :-0.04303   Median :-0.2629   Median :-0.001191   Median :-0.2792   Median :-0.04012  
+ Mean   : 0.00000   Mean   : 0.0000   Mean   : 0.000000   Mean   : 0.0000   Mean   : 0.00000  
+ 3rd Qu.: 0.61151   3rd Qu.: 0.2669   3rd Qu.: 0.607721   3rd Qu.: 0.2500   3rd Qu.: 0.58914  
+ Max.   : 6.73683   Max.   :13.1152   Max.   : 6.992509   Max.   :15.1201   Max.   : 6.62442  
+                                                                                              
+   mfcc19_var       mfcc20_mean         mfcc20_var                     Genre     
+ Min.   :-1.2482   Min.   :-6.60984   Min.   :-1.2282   -1.56693736312594 :1000  
+ 1st Qu.:-0.5886   1st Qu.:-0.58762   1st Qu.:-0.5880   0.173794378264553 :1000  
+ Median :-0.2775   Median :-0.02158   Median :-0.2797   0.521940726542652 :1000  
+ Mean   : 0.0000   Mean   : 0.00000   Mean   : 0.0000   0.870087074820752 :1000  
+ 3rd Qu.: 0.2490   3rd Qu.: 0.59662   3rd Qu.: 0.2344   1.21823342309885  :1000  
+ Max.   :26.1690   Max.   : 6.68724   Max.   :18.3694   -0.522498318291646: 999  
+                                                        (Other)           :3991  
